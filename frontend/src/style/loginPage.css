@@ -275,3 +275,36 @@
     transition: none;
   }
 }
+
+/* Legal links */
+
+.login-legal-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.login-legal-links a {
+  color: var(--login-muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.login-legal-links a:hover {
+  color: var(--login-purple-hover);
+  text-decoration: underline;
+}
+
+.login-legal-links a:focus-visible {
+  outline: 2px solid var(--login-purple);
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+
+.login-legal-links span {
+  color: var(--login-muted);
+}

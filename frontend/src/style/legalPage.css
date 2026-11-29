@@ -1,0 +1,152 @@
+/* Privacy Policy and Terms of Service */
+
+.legal-page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 40px 24px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+}
+
+.legal-page * {
+  box-sizing: border-box;
+}
+
+.legal-page {
+  box-sizing: border-box;
+}
+
+.legal-card {
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 40px 48px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(88, 50, 125, 0.08);
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.legal-card a {
+  color: #8125c9;
+  text-decoration: none;
+}
+
+.legal-card a:hover {
+  text-decoration: underline;
+}
+
+.legal-card a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+
+.legal-back-link {
+  display: inline-block;
+  margin-bottom: 24px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.legal-header {
+  padding-bottom: 24px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--border);
+}
+
+.legal-header h1 {
+  margin: 0 0 8px;
+  color: var(--text-h);
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.7px;
+  -webkit-text-stroke: 0;
+}
+
+.legal-header p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.legal-card section {
+  margin-bottom: 28px;
+}
+
+.legal-card section h2 {
+  margin: 0 0 12px;
+  color: var(--text-h);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.legal-card section p,
+.legal-card section li {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.legal-card section p + p {
+  margin-top: 12px;
+}
+
+.legal-card section ul {
+  padding-left: 24px;
+  margin: 12px 0;
+}
+
+.legal-card section li + li {
+  margin-top: 6px;
+}
+
+.legal-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  padding-top: 24px;
+  margin-top: 32px;
+  border-top: 1px solid var(--border);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Mobile layout */
+
+@media (max-width: 640px) {
+  .legal-page {
+    padding: 16px 12px;
+  }
+
+  .legal-card {
+    padding: 24px 20px;
+    border-radius: 14px;
+  }
+
+  .legal-header h1 {
+    font-size: 28px;
+  }
+
+  .legal-card section h2 {
+    font-size: 18px;
+  }
+
+  .legal-card section p,
+  .legal-card section li {
+    font-size: 14px;
+  }
+
+  .legal-card section {
+    margin-bottom: 24px;
+  }
+
+  .legal-footer {
+    gap: 16px;
+  }
+}
