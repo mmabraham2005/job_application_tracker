@@ -6,7 +6,9 @@ import LoadingScreen from "./components/LoadingScreen";
 import { getCurrentUser, logout } from "./services/ApplicationApi";
 import DashboardView from "./view/DashboardView";
 import LoginPage from "./view/LoginPage";
+import PrivacyPolicy from "./view/PrivacyPolicy";
 import ProfileSettings from "./view/ProfileSettings";
+import TermsOfService from "./view/TermsOfService";
 
 function RootRedirect() {
   const { search } = useLocation();
@@ -17,6 +19,7 @@ function RootRedirect() {
 function App() {
   const [user, setUser] = useState(null);
   const [checking, setChecking] = useState(true);
+  const { pathname } = useLocation();
 
   useEffect(() => {
     getCurrentUser()
@@ -31,6 +34,14 @@ function App() {
     } finally {
       setUser(null);
     }
+  }
+
+  if (pathname === "/privacy" || pathname === "/privacy/") {
+    return <PrivacyPolicy />;
+  }
+
+  if (pathname === "/terms" || pathname === "/terms/") {
+    return <TermsOfService />;
   }
 
   if (checking) return <LoadingScreen />;

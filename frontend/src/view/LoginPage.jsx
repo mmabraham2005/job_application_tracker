@@ -1,5 +1,6 @@
 import { GoogleLogin } from "@react-oauth/google";
 import { useRef, useState } from "react";
+import { Link } from "react-router-dom";
 import { loginAsGuest, loginWithGoogle } from "../services/ApplicationApi";
 import "../style/loginPage.css";
 
@@ -112,6 +113,12 @@ function LoginPage({ onLogin }) {
       </main>
 
       <footer className="login-footer">
+        <nav className="login-legal-links" aria-label="Legal information">
+          <Link to="/privacy">Privacy Policy</Link>
+          <span aria-hidden="true">·</span>
+          <Link to="/terms">Terms of Service</Link>
+        </nav>
+
         <p>Developed by Team 9</p>
       </footer>
     </div>
